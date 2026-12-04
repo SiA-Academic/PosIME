@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="title desc">
+  <title id="title">PPGCC - versão monocromática</title>
+  <desc id="desc">Versão em azul institucional da identidade permanente do PPGCC.</desc>
+  <g fill="none" stroke="#142D69" stroke-width="30" stroke-linecap="butt" transform="translate(30 20) scale(1.18)">
+    <path d="M162.33 57.67 A74 74 0 0 0 90.85 38.52"/>
+    <path d="M78.72 42.94 A74 74 0 0 0 36.28 103.55"/>
+    <path d="M36.28 116.45 A74 74 0 0 0 78.72 177.06"/>
+    <path d="M90.85 181.48 A74 74 0 0 0 162.33 162.33"/>
+  </g>
+  <path d="M278 48 V252" stroke="#142D69" stroke-width="3"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#142D69">
+    <text x="330" y="136" font-size="105" font-weight="700" letter-spacing="1">PPGCC</text>
+    <text x="335" y="187" font-size="24" font-weight="700" letter-spacing="1.7">PROGRAMA DE PÓS-GRADUAÇÃO EM CIÊNCIA DA COMPUTAÇÃO</text>
+    <text x="335" y="235" font-size="28" font-weight="400" letter-spacing="1.5">IME–USP</text>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" role="img" aria-labelledby="ppgcc-assinatura-horizontal-simplificada-colorida-title ppgcc-assinatura-horizontal-simplificada-colorida-desc">
+  <title id="ppgcc-assinatura-horizontal-simplificada-colorida-title">Assinatura horizontal simplificada colorida / Simplified horizontal lockup - colour</title>
+  <desc id="ppgcc-assinatura-horizontal-simplificada-colorida-desc">Marca permanente do PPGCC, sem incorporação das marcas IME ou USP. Permanent PPGCC brand, without incorporating the IME or USP marks.</desc>
+  <g transform="translate(30 20) scale(1.18)" fill="none" stroke-width="30" stroke-linecap="butt">
+    <path d="M162.33 57.67 A74 74 0 0 0 90.85 38.52" stroke="#142D69"/>
+    <path d="M78.72 42.94 A74 74 0 0 0 36.28 103.55" stroke="#0064A0"/>
+    <path d="M36.28 116.45 A74 74 0 0 0 78.72 177.06" stroke="#82143C"/>
+    <path d="M90.85 181.48 A74 74 0 0 0 162.33 162.33" stroke="#E6AF3C"/>
+    </g> <path d="M278 48 V252" stroke="#142D69" stroke-width="3"/> <text x="330" y="183" fill="#142D69" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="700" text-anchor="start" letter-spacing="1.2">PPGCC</text>
+</svg>

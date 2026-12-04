@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="ppgcc-simbolo-negativa-title ppgcc-simbolo-negativa-desc">
+  <title id="ppgcc-simbolo-negativa-title">Símbolo negativa / Symbol - negative</title>
+  <desc id="ppgcc-simbolo-negativa-desc">Marca permanente do PPGCC, sem incorporação das marcas IME ou USP. Permanent PPGCC brand, without incorporating the IME or USP marks.</desc>
+  <g fill="none" stroke-width="60" stroke-linecap="butt">
+    <path d="M369.14 142.86 A160 160 0 0 0 214.59 101.45" stroke="#FFFFFF"/>
+    <path d="M188.38 111.00 A160 160 0 0 0 96.61 242.05" stroke="#FFFFFF"/>
+    <path d="M96.61 269.95 A160 160 0 0 0 188.38 401.00" stroke="#FFFFFF"/>
+    <path d="M214.59 410.55 A160 160 0 0 0 369.14 369.14" stroke="#FFFFFF"/>
+    </g>
+</svg>

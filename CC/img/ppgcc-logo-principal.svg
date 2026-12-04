@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="title desc">
+  <title id="title">PPGCC - Programa de Pós-Graduação em Ciência da Computação do IME-USP</title>
+  <desc id="desc">Um C abstrato formado por quatro módulos iguais acompanha a sigla PPGCC.</desc>
+
+  <!-- Símbolo: quatro trajetórias de mesmo peso formando um único C. -->
+  <g transform="translate(30 20) scale(1.18)" fill="none" stroke-width="30" stroke-linecap="butt">
+    <path d="M162.33 57.67 A74 74 0 0 0 90.85 38.52" stroke="#142D69"/>
+    <path d="M78.72 42.94 A74 74 0 0 0 36.28 103.55" stroke="#0064A0"/>
+    <path d="M36.28 116.45 A74 74 0 0 0 78.72 177.06" stroke="#82143C"/>
+    <path d="M90.85 181.48 A74 74 0 0 0 162.33 162.33" stroke="#E6AF3C"/>
+  </g>
+
+  <path d="M278 48 V252" stroke="#142D69" stroke-width="3"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#142D69">
+    <text x="330" y="136" font-size="105" font-weight="700" letter-spacing="1">PPGCC</text>
+    <text x="335" y="187" font-size="24" font-weight="700" letter-spacing="1.7">PROGRAMA DE PÓS-GRADUAÇÃO EM CIÊNCIA DA COMPUTAÇÃO</text>
+    <text x="335" y="235" font-size="28" font-weight="400" letter-spacing="1.5">IME–USP</text>
+  </g>
+</svg>

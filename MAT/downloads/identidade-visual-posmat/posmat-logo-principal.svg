@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="title desc">
+  <title id="title">PósMat — Pós-Graduação em Matemática do IME-USP</title>
+  <desc id="desc">Um M abstrato em quatro módulos coloridos acompanha a marca de trabalho PósMat e o nome Pós-Graduação em Matemática.</desc>
+  <g transform="translate(-37 -29) scale(.7)">
+    <path d="M96 136H152V376H96Z" fill="#142D69"/>
+    <path d="M164 156L248 276V368L164 250Z" fill="#0064A0"/>
+    <path d="M264 276L348 156V250L264 368Z" fill="#82143C"/>
+    <path d="M360 136H416V376H360Z" fill="#E6AF3C"/>
+  </g>
+  <path d="M278 48V252" stroke="#142D69" stroke-width="3"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#142D69">
+    <text x="330" y="136" font-size="105" font-weight="700" letter-spacing="1">PósMat</text>
+    <text x="335" y="187" font-size="28" font-weight="700" letter-spacing="1.2">PÓS-GRADUAÇÃO EM MATEMÁTICA</text>
+    <text x="335" y="235" font-size="28" font-weight="400" letter-spacing="1.5">IME–USP</text>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">PósMat — símbolo</title>
+  <desc id="desc">Um M abstrato em quatro módulos geométricos: azul escuro, azul, vinho e dourado. Proposta de identidade para a Pós-Graduação em Matemática do IME-USP.</desc>
+  <rect width="512" height="512" rx="48" fill="#FFFFFF"/>
+  <path d="M96 136H152V376H96Z" fill="#142D69"/>
+  <path d="M164 156L248 276V368L164 250Z" fill="#0064A0"/>
+  <path d="M264 276L348 156V250L264 368Z" fill="#82143C"/>
+  <path d="M360 136H416V376H360Z" fill="#E6AF3C"/>
+</svg>

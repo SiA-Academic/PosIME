@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 820" role="img" aria-labelledby="ppgcc-assinatura-vertical-completa-colorida-title ppgcc-assinatura-vertical-completa-colorida-desc">
+  <title id="ppgcc-assinatura-vertical-completa-colorida-title">Assinatura vertical completa colorida / Complete vertical lockup - colour</title>
+  <desc id="ppgcc-assinatura-vertical-completa-colorida-desc">Marca permanente do PPGCC, sem incorporação das marcas IME ou USP. Permanent PPGCC brand, without incorporating the IME or USP marks.</desc>
+  <g transform="translate(100 50) scale(2)" fill="none" stroke-width="30" stroke-linecap="butt">
+    <path d="M162.33 57.67 A74 74 0 0 0 90.85 38.52" stroke="#142D69"/>
+    <path d="M78.72 42.94 A74 74 0 0 0 36.28 103.55" stroke="#0064A0"/>
+    <path d="M36.28 116.45 A74 74 0 0 0 78.72 177.06" stroke="#82143C"/>
+    <path d="M90.85 181.48 A74 74 0 0 0 162.33 162.33" stroke="#E6AF3C"/>
+    </g> <path d="M150 490 H490" stroke="#142D69" stroke-width="3"/> <text x="320" y="610" fill="#142D69" font-family="Arial, Helvetica, sans-serif" font-size="105" font-weight="700" text-anchor="middle" letter-spacing="1.2">PPGCC</text> <text x="320" y="682" fill="#142D69" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="1.2">PROGRAMA DE PÓS-GRADUAÇÃO</text> <text x="320" y="718" fill="#142D69" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="1.2">EM CIÊNCIA DA COMPUTAÇÃO</text>
+</svg>

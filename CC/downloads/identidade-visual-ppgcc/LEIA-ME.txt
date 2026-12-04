@@ -1,0 +1,33 @@
+IDENTIDADE VISUAL DO PPGCC / PPGCC VISUAL IDENTITY
+Versão / Version: 2026-08-05
+
+COMPOSIÇÕES / COMPOSITIONS
+- Assinatura horizontal completa / Complete horizontal lockup
+- Assinatura horizontal simplificada / Simplified horizontal lockup
+- Assinatura vertical completa / Complete vertical lockup
+- Assinatura vertical simplificada / Simplified vertical lockup
+- Símbolo / Symbol
+
+VARIAÇÕES / VARIATIONS
+- Colorida / Colour
+- Monocromática em azul principal / Monochrome in primary blue
+- Negativa branca e transparente / White transparent negative
+
+FORMATOS / FORMATS
+- SVG: vetor escalável / scalable vector
+- PNG: fundo transparente, preferencial para slides / transparent background, preferred for slides
+- JPG: fundo branco; versões negativas usam fundo azul / white background; negative versions use a blue background
+
+PALETA / PALETTE
+- #142D69 azul principal / primary blue
+- #0064A0 azul complementar / complementary blue
+- #82143C vinho / wine
+- #E6AF3C dourado / gold
+
+USO / USAGE
+- Mantenha uma área livre equivalente à espessura de um módulo do C em todos os lados.
+- Keep clear space equal to one C-module stroke on every side.
+- Não estique, comprima, gire, recolora ou reorganize os elementos.
+- Do not stretch, compress, rotate, recolour or rearrange the elements.
+- A marca do PPGCC permanece separada das assinaturas do IME e da USP.
+- Keep the PPGCC brand separate from the IME and USP signatures.

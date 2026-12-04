@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Símbolo do PPGCC</title>
+  <desc id="desc">Letra C abstrata formada por quatro módulos geométricos iguais.</desc>
+  <rect width="512" height="512" rx="48" fill="#FFFFFF"/>
+  <g fill="none" stroke-width="60" stroke-linecap="butt">
+    <path d="M369.14 142.86 A160 160 0 0 0 214.59 101.45" stroke="#142D69"/>
+    <path d="M188.38 111.00 A160 160 0 0 0 96.61 242.05" stroke="#0064A0"/>
+    <path d="M96.61 269.95 A160 160 0 0 0 188.38 401.00" stroke="#82143C"/>
+    <path d="M214.59 410.55 A160 160 0 0 0 369.14 369.14" stroke="#E6AF3C"/>
+  </g>
+</svg>
