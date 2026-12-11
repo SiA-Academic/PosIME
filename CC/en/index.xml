@@ -272,29 +272,10 @@
  &lt;input id="knowledge-search-students-en" name="q" type="search" inputmode="search" autocomplete="off" data-knowledge-input placeholder="E.g. deadline to change advisor"&gt;
  &lt;button type="button" data-knowledge-clear hidden&gt;Clear&lt;/button&gt;
  &lt;/div&gt;
- &lt;p class="knowledge-search-help"&gt;Enter keywords, the beginning of a term, a phrase or a complete question. The search recognises synonyms, spelling variants and minor typing mistakes.&lt;/p&gt;</description></item><item><title>Guidelines for the use of artificial intelligence</title><link>https://sia-academic.github.io/PosIME/CC/en/academic-writing-with-ai/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://sia-academic.github.io/PosIME/CC/en/academic-writing-with-ai/</guid><description>&lt;blockquote&gt;
- &lt;p&gt;&lt;strong&gt;Draft for discussion.&lt;/strong&gt; This text has not yet been approved by the CCP.&lt;/p&gt;
-&lt;/blockquote&gt;
+ &lt;p class="knowledge-search-help"&gt;Enter keywords, the beginning of a term, a phrase or a complete question. The search recognises synonyms, spelling variants and minor typing mistakes.&lt;/p&gt;</description></item><item><title>Using AI in academic writing</title><link>https://sia-academic.github.io/PosIME/CC/en/academic-writing-with-ai/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://sia-academic.github.io/PosIME/CC/en/academic-writing-with-ai/</guid><description>&lt;p&gt;This guidance for students adds no requirements to the &lt;a href="https://leginf.usp.br/resolucoes/resolucao-copgr-no-8877-de-11-de-novembro-de-2025/" rel="external"&gt;PPGCC regulations&lt;/a&gt;.&lt;/p&gt;
 
-&lt;nav aria-label="Guidelines contents"&gt;
- &lt;h2&gt;In this document&lt;/h2&gt;
- &lt;ol&gt;
- &lt;li&gt;&lt;a href="#purpose"&gt;Purpose and scope&lt;/a&gt;&lt;/li&gt;
- &lt;li&gt;&lt;a href="#principles"&gt;Principles&lt;/a&gt;&lt;/li&gt;
- &lt;li&gt;&lt;a href="#levels"&gt;Levels of use in courses&lt;/a&gt;&lt;/li&gt;
- &lt;li&gt;&lt;a href="#theses"&gt;Dissertations, theses and qualifying examinations&lt;/a&gt;&lt;/li&gt;
- &lt;li&gt;&lt;a href="#artefacts"&gt;Literature, code, data and images&lt;/a&gt;&lt;/li&gt;
- &lt;li&gt;&lt;a href="#confidentiality"&gt;Confidentiality and intellectual property&lt;/a&gt;&lt;/li&gt;
- &lt;li&gt;&lt;a href="#authorship"&gt;Authorship, publication and reviews&lt;/a&gt;&lt;/li&gt;
- &lt;li&gt;&lt;a href="#disclosure"&gt;Disclosure of use&lt;/a&gt;&lt;/li&gt;
- &lt;li&gt;&lt;a href="#misuse"&gt;Inappropriate uses and review&lt;/a&gt;&lt;/li&gt;
- &lt;li&gt;&lt;a href="#responsibilities"&gt;Responsibilities and revision&lt;/a&gt;&lt;/li&gt;
- &lt;/ol&gt;
-&lt;/nav&gt;
-
-&lt;section id="purpose"&gt;
- &lt;h2&gt;1. Purpose and scope&lt;/h2&gt;
- &lt;p&gt;PPGCC recognises that artificial intelligence systems, especially generative tools, can support teaching, research and academic work.&lt;/p&gt;</description></item><item><title>Master's call for applications</title><link>https://sia-academic.github.io/PosIME/CC/en/admissions/masters-call/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://sia-academic.github.io/PosIME/CC/en/admissions/masters-call/</guid><description>&lt;p&gt;Admission to the Master's degree is governed by an annual call published in Portuguese. The call defines eligibility, required documents, evaluation stages, deadlines and the application channel.&lt;/p&gt;
+&lt;h2 id="in-practice"&gt;How can I use AI in my work?&lt;/h2&gt;
+&lt;p&gt;A CAPES discussion paper describes how AI can help when writing in another language. It emphasises that authors remain responsible for checking their work and protecting confidential information. &lt;a href="https://www.gov.br/capes/pt-br/centrais-de-conteudo/23042025_Relatorio_2575649_A_inteligencia_artificial_na_pesquisa_e_no_fomento.pdf/@@display-file/file" rel="external"&gt;AI in research and research funding (in Portuguese)&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Master's call for applications</title><link>https://sia-academic.github.io/PosIME/CC/en/admissions/masters-call/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://sia-academic.github.io/PosIME/CC/en/admissions/masters-call/</guid><description>&lt;p&gt;Admission to the Master's degree is governed by an annual call published in Portuguese. The call defines eligibility, required documents, evaluation stages, deadlines and the application channel.&lt;/p&gt;
 
 &lt;ul&gt;
  &lt;li&gt;&lt;a href="https://sia-academic.github.io/PosIME/CC/media/imported/edital-de-selecao-para-mestrado-2026-b1780045d4.pdf"&gt;2026 Master's call — previous document, for reference only (PDF, Portuguese)&lt;/a&gt;&lt;/li&gt;
